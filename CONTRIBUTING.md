@@ -4,7 +4,7 @@ Thanks for your interest! This document covers shared guidelines for all Lévrie
 
 ## Workspace setup
 
-See [`levrier-tech/.dev`](https://github.com/levrier-tech/.dev) for the multi-root workspace and the unified DevContainer.
+See [`levrier-tech/kennel`](https://github.com/levrier-tech/kennel) for the multi-root workspace and the unified DevContainer.
 
 ## Pull Requests
 
@@ -24,7 +24,7 @@ See [`levrier-tech/.dev`](https://github.com/levrier-tech/.dev) for the multi-ro
 - Description ≤72 chars, lowercase, imperative mood, no trailing period
 - Always include exactly ONE emoji
 
-Type → emoji table: see [`levrier-tech/.dev/AGENTS.md`](https://github.com/levrier-tech/.dev/blob/main/AGENTS.md).
+Type → emoji table: see [`levrier-tech/kennel/AGENTS.md`](https://github.com/levrier-tech/kennel/blob/main/AGENTS.md).
 
 ## Reporting bugs / suggesting features
 

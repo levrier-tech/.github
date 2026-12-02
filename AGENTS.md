@@ -1,6 +1,6 @@
 # AGENTS.md — Lévrier Tech `.github`
 
-This repository inherits the [canonical organization rules](https://github.com/levrier-tech/.dev/blob/main/AGENTS.md). Only project-specific details are documented here.
+This repository inherits the [canonical organization rules](https://github.com/levrier-tech/kennel/blob/main/AGENTS.md). Only project-specific details are documented here.
 
 ## Scope
 
